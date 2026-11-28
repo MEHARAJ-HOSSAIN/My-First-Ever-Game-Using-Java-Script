@@ -50,7 +50,7 @@ function holding(){
 holding();
 function scoring(){
         start=setInterval(()=>{
-        score+=10;
+        score+=1;
         board.innerHTML=String(score).padStart(4,"0");
         },500);}
 
